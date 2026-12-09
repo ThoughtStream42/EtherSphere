@@ -1,0 +1,1 @@
+Extract the entire ZIP, keep lib beside index.html, then open index.html in Chrome or Edge. Open MilkDrop and click Load offline MilkDrop library. WebGL2 required. Microphone may require localhost or HTTPS. For localhost run python -m http.server 8000 from this folder and open http://localhost:8000. No internet needed for bundled presets. Browser runtime not tested.
